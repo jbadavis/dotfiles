@@ -1,4 +1,4 @@
-export ZSH=/Users/jackdavis/.oh-my-zsh
+export ZSH=/Users/jack.davis/.oh-my-zsh
 
 export ZSH_THEME="jack"
 
@@ -9,7 +9,7 @@ source $ZSH/oh-my-zsh.sh
 init_fzf() {
   export FZF_DEFAULT_COMMAND="fd --type file --follow --hidden --exclude .git"
   export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
-  export FZF_DEFAULT_OPTS="--ansi --inline-info --layout=reverse"
+  export FZF_DEFAULT_OPTS="--ansi --inline-info --no-info --layout=reverse"
 
   [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
