@@ -26,7 +26,7 @@ Plug 'lervag/vimtex'
 
 Plug 'vimwiki/vimwiki'
   let wiki = {}
-  let g:vimwiki_list = [{'path': '~/wiki/', 'syntax': 'markdown', 'ext': '.md'}]
+  let g:vimwiki_list = [{'path': '~/Google\ Drive/My\ Drive/wiki/', 'syntax': 'markdown', 'ext': '.md'}]
   let wiki.nested_syntaxes = {
     \  'rust': 'rust',
     \  'js': 'javascript',
@@ -106,7 +106,7 @@ Plug 'dense-analysis/ale'
 
 Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
 Plug 'junegunn/fzf.vim'
-  let g:fzf_layout = { 'window': { 'width': 0.5, 'height': 0.5 } }
+  let g:fzf_layout = { 'window': { 'width': 0.6, 'height': 0.6 } } 
 
 Plug 'SirVer/ultisnips'
   let g:UltiSnipsSnippetDir = "~/.vim/snippets/"
@@ -142,6 +142,7 @@ colo nord
 
 set autoindent
 set autoread
+set autowrite
 set background=dark
 set backspace=indent,eol,start
 set clipboard=unnamed
@@ -160,13 +161,14 @@ set noswapfile
 set nowrap
 set scrolloff=2
 set ignorecase
+set smartcase
 set splitbelow
 set splitright
 set timeoutlen=1000
 set ttimeoutlen=0
 set undodir=~/.vim/tmp/undo//
 set undofile
-set updatetime=100
+set updatetime=250
 set wildignore+=/node_modules/**
 set wildmenu
 set wildoptions=pum,fuzzy
@@ -231,7 +233,6 @@ nnoremap <silent><leader>av :ALEGoToDefinition -vsplit<CR>
 nnoremap <silent><leader>as :ALEGoToDefinition -split<CR>
 nnoremap <silent><leader>ad :ALEDetail<CR>
 nnoremap <silent><leader>ar :ALEReset<CR>
-nnoremap <silent><leader>as :ALEStopAllLSPs<CR>
 nnoremap <silent><leader>at :ALEGoToTypeDefinition<CR>
 
 nnoremap <leader>D :cd ~/Git/
@@ -270,3 +271,5 @@ imap <silent><c-l> <Plug>(copilot-accept-word)
 imap <c-x><c-l> <plug>(fzf-complete-line)
 
 nnoremap <leader>d :put =strftime('# %a %d-%m-%Y %H:%M')<CR>
+
+vnoremap <leader>cc :rclaude -p "Tighten this prose, keep my voice, output only the text"<CR>
