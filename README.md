@@ -75,6 +75,8 @@ ln -s "$ROOT/zsh/jack.zsh-theme" ~/.oh-my-zsh/themes/jack.zsh-theme
 # Claude
 ln -s "$ROOT/claude/settings.json" ~/.claude/settings.json
 ln -s "$ROOT/claude/CLAUDE.md" ~/.claude/CLAUDE.md
+mkdir -p ~/.claude/skills
+for d in "$ROOT"/claude/skills/*/; do ln -s "${d%/}" ~/.claude/skills/; done
 ```
 
 ### 5 Install Homebrew Packages

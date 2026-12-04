@@ -27,6 +27,7 @@ Plug 'lervag/vimtex'
 Plug 'vimwiki/vimwiki'
   let wiki = {}
   let g:vimwiki_list = [{'path': '~/Google\ Drive/My\ Drive/wiki/', 'syntax': 'markdown', 'ext': '.md'}]
+  let g:vimwiki_auto_chdir = 0
   let wiki.nested_syntaxes = {
     \  'rust': 'rust',
     \  'js': 'javascript',
@@ -272,4 +273,4 @@ imap <c-x><c-l> <plug>(fzf-complete-line)
 
 nnoremap <leader>d :put =strftime('# %a %d-%m-%Y %H:%M')<CR>
 
-vnoremap <leader>cc :rclaude -p "Tighten this prose, keep my voice, output only the text"<CR>
+nnoremap <leader>cc :vertical :term claude<CR>
